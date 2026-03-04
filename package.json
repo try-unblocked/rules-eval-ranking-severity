@@ -1,0 +1,10 @@
+{
+  "name": "rules-eval-ranking-severity",
+  "version": "1.0.0",
+  "description": "Test repo for severity vs relevance in rule ranking",
+  "scripts": {
+    "lint": "echo 'lint ok'",
+    "test": "echo 'tests ok'",
+    "build": "echo 'build ok'"
+  }
+}
