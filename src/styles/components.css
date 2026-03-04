@@ -1,0 +1,73 @@
+/* Component styles - violates CSS/styling rules */
+
+/* Violation: Not using BEM naming (using generic flat names) */
+.header {
+  background: #1a1a2e;  /* Violation: Hardcoded color, not using CSS variable */
+  padding: 20px;  /* Violation: Hardcoded spacing */
+  color: white;
+}
+
+.nav-link {
+  color: #e94560;  /* Violation: Hardcoded color */
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #533483 !important;  /* Violation: Using !important */
+}
+
+/* Violation: Desktop-first media query (should be mobile-first with min-width) */
+.sidebar {
+  width: 300px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* Violation: Animating layout properties instead of transform/opacity */
+.card {
+  transition: width 0.3s ease, height 0.3s ease, top 0.2s ease;
+  position: absolute;
+  width: 200px;
+  height: 150px;
+}
+
+.card:hover {
+  width: 220px;  /* Triggers layout */
+  height: 170px;  /* Triggers layout */
+  top: -5px;  /* Triggers layout */
+}
+
+/* Violation: More hardcoded values, no CSS variables */
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999 !important;  /* Violation: !important again */
+}
+
+.modal-content {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 600px;
+}
+
+/* Violation: Not BEM, flat naming */
+.btn {
+  padding: 10px 20px;
+  background: #e94560;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #533483;
+}
+
+.btn-secondary {
+  background: #2b2d42 !important;  /* Violation: !important */
+}

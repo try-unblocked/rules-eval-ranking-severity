@@ -1,0 +1,31 @@
+/* Layout styles - more CSS violations */
+
+/* Violation: Desktop-first approach */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;  /* Hardcoded */
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 12px;
+  }
+}
+
+/* Violation: Animating left/margin instead of transform */
+.drawer {
+  position: fixed;
+  left: -300px;
+  transition: left 0.3s ease;
+}
+
+.drawer--open {
+  left: 0;
+}
